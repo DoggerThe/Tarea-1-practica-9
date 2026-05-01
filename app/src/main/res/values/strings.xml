@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">U14IntentsDemo</string>
+    <string name="hint_nombre">Escribe tu nombre</string>
+    <string name="btn_detalle">Ir a detalle</string>
+    <!-- DetailActivity-->
+    <string name="saludo_default">Estudiante</string>
+    <string name="saludo_texto">Hola %1$s </string>
+    <string name="saludo_edad">Hola %1$s (%2$d años)</string>
+    <string name="saludo_completo">Hola %1$s (%2$d años) mi correo electrónico es (%3$s)</string>
+    <string name="hint_correo">Escribe tu correo electrónico</string>
+    <!-- Extra: botón de Intent implícito-->
+    <string name="btn_web">Abrir web UG</string>
+</resources>
